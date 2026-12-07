@@ -1,37 +1,62 @@
-# Snehal Maruche
-### Senior QA Engineer
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Snehal-1996/Snehal-1996/main/profile-banner.svg" alt="Snehal Maruche, Senior QA Engineer" width="100%">
+  <p><a href="https://snehal-1996.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/snehal-maruche-622435221">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:maruche.snehal@gmail.com">Email</a></p>
+  <p>
+    <img src="https://img.shields.io/badge/Java-Automation-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+    <img src="https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium WebDriver">
+    <img src="https://img.shields.io/badge/Appium-Mobile-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium">
+    <img src="https://img.shields.io/badge/Postman-API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+    <img src="https://img.shields.io/badge/Azure_DevOps-CI%2FCD-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps">
+  </p>
+</div>
 
-I’m a QA Engineer with 5+ years of experience in manual, automation, API, and database testing. I focus on risk-based quality, reliable releases, and helping teams catch issues early across web and mobile products.
+## Senior QA Engineer
 
-## QA Focus
-- Test planning, strategy, estimation, and requirements analysis
-- Functional, regression, integration, system, UAT, smoke, and exploratory testing
-- Risk-based testing, test case design, RTM, and boundary value analysis
-- Defect triage, release management, reporting, and sign-off
-- Team leadership, mentoring, and stakeholder collaboration
+Senior QA Engineer with 5+ years of experience leading quality across web and mobile products. I shape test strategy, focus effort on product risk, and help teams make confident release decisions through clear test evidence and practical automation.
 
-## Tools & Technologies
-- **UI automation:** Selenium WebDriver, Java, TestNG, JUnit, Cypress
-- **Mobile:** Appium, Android, iOS
-- **API:** Postman, RestAssured
-- **Database:** SQL, CRUD validation, data migration and consistency testing
-- **Delivery:** Azure DevOps, CI/CD, Jira, TestRail, GitHub
-- **Ways of working:** Agile Scrum, Kanban, SDLC, STLC
+## QA leadership & impact
+
+- Led a **10+ member QA team** at Neoastra, coordinating test planning, execution, defect management, and quality reporting.
+- Led automation initiatives that achieved a **40% reduction in testing effort**.
+- Owned end-to-end QA activities across planning, risk-based validation, defect triage, release reporting, and sign-off.
+
+## Selected project work
+
+### Asset Intelligence
+QA across a connected asset lifecycle, including live dashboards, inventory and custodian views, asset status and depreciation, RFID and location rules, automated missing or misplaced alerts, user tasks, and reporting.
+
+**QA coverage:** workflow and state-transition testing, rule and notification validation, role and permission checks, mobile testing, and regression automation.
+
+### TaaS-MI · Manufacturing Intelligence
+QA across work order management from creation through completion, including shop-floor activity, Android and iOS workflows, user-assigned tasks, work order status changes, workforce hours and payment calculations, API validation, and scheduled CSV transfers.
+
+**QA coverage:** end-to-end and state-transition testing, boundary and calculation checks, API and data validation, mobile testing, and integration testing for scheduled file transfers.
+
+### Photo clustering & mobile QA
+Led QA for photo similarity and person-clustering experiences across mobile and set-top-box TV. Automated **31 Android test cases with Appium** to reduce repeat manual testing. Client details are intentionally omitted.
+
+## Quality engineering toolkit
+
+- **Test leadership:** test strategy and planning, estimation, requirements analysis, risk-based testing, defect lifecycle, release management, stakeholder communication
+- **Testing:** functional, regression, integration, system, smoke, sanity, UAT, exploratory, mobile, API, database, and data validation
+- **Automation:** Selenium WebDriver, Java, TestNG, JUnit, Appium, Cypress
+- **API & data:** Postman, RestAssured, SQL, CRUD and data consistency validation
+- **Delivery:** Azure DevOps, CI/CD, Jira, TestRail, GitHub, Excel
+- **Methods:** Agile Scrum, Kanban, SDLC, STLC, boundary value analysis
 
 ## Experience
-- **OmniTaaS — Quality Assurance Engineer** · 2024–Present  
-  Leading end-to-end QA, release validation, automation, API and database testing, and QA reporting.
-- **Neoastra — Senior Quality Engineer** · 2022–2024  
-  Led a QA team of 10+ and automation initiatives that reduced testing effort by 40%.
-- **Winuall — Quality Assurance Engineer** · 2021–2022  
-  Contributed to Agile QA, regression automation, release validation, and defect management.
 
-## Domains
+- **OmniTaaS** · Quality Assurance Engineer · Jul 2024–Present
+- **Neoastra Pvt. Ltd.** · Senior Quality Engineer · Mar 2022–Jun 2024
+- **Winuall Pvt. Ltd.** · Quality Assurance Engineer · Jul 2021–Mar 2022
+
+## Domains & education
+
 E-commerce · Healthcare · Finance · Shipping
 
-## Education
-- Bachelor of Engineering, Electronics and Communication
-- Diploma, Electronics and Communication
+**B.E. in Electronics and Communication** · KLE Dr. MS Sheshgiri College of Engineering & Technology, 2019  
+**Diploma in Electronics and Communication** · Motichand Lengade Bhartesh Polytechnic, 2016
 
-## Find me
-[Portfolio](https://snehal-1996.github.io/) · [LinkedIn](https://linkedin.com/in/snehal-maruche-622435221) · [Email](mailto:maruche.snehal@gmail.com)
+---
+
+<sub>Project summaries are intentionally anonymized. The portfolio includes additional project context and QA examples.</sub>
