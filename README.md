@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/Snehal-1996/Snehal-1996/main/profile-banner.svg" alt="Snehal Maruche, Senior QA Engineer" width="100%">
   <p><a href="https://snehal-1996.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/snehal-maruche-622435221">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:maruche.snehal@gmail.com">Email</a></p>
   <p>
+    <img src="https://img.shields.io/badge/Manual_Testing-0E7490?style=for-the-badge" alt="Manual Testing">
+    <img src="https://img.shields.io/badge/Functional_Testing-2563EB?style=for-the-badge" alt="Functional Testing">
+    <img src="https://img.shields.io/badge/Black_Box_Testing-334155?style=for-the-badge" alt="Black Box Testing">
+    <img src="https://img.shields.io/badge/SDLC-1D4ED8?style=for-the-badge" alt="SDLC">
+    <img src="https://img.shields.io/badge/STLC-6D28D9?style=for-the-badge" alt="STLC">
+    <img src="https://img.shields.io/badge/Agile-14B8A6?style=for-the-badge" alt="Agile">
     <img src="https://img.shields.io/badge/Java-Automation-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
     <img src="https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium WebDriver">
     <img src="https://img.shields.io/badge/Appium-Mobile-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium">
