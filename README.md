@@ -58,7 +58,7 @@ Led QA for photo similarity and person-clustering experiences across mobile and 
 
 ## Domains & education
 
-E-commerce · Healthcare · Finance · Shipping
+E-commerce · Healthcare · Finance · Shipping · Banking
 
 **B.E. in Electronics and Communication** · KLE Dr. MS Sheshgiri College of Engineering & Technology, 2019  
 **Diploma in Electronics and Communication** · Motichand Lengade Bhartesh Polytechnic, 2016
